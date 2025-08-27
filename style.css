@@ -1,0 +1,319 @@
+.attribution { font-size: 11px; text-align: center; display: none;}
+.attribution a { color: hsl(228, 45%, 44%); }
+
+
+@media screen and (max-width: 500px) {
+    /* Styles for screens up to 375px wide */
+    
+body{
+    background-color: hsl(221, 100%, 96%);
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    font-family: "Hanken Grotesk", sans-serif;
+    padding: 9%;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 20px;
+}
+.pic{
+    background-image: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    padding: 20px 30px;
+    width: 180px;
+    height: 210px;
+    border-radius: 20px;
+    text-align: center;
+    color: hsl(0, 0%, 100%);
+    justify-items: center;
+}
+.pic-title{
+    font-size: 12px;
+    font-weight: 500;
+    color: hsl(0, 0%, 80%);
+    margin-bottom: 17px;
+}
+.pic-circle{
+    border-radius: 100%;
+    background-image: linear-gradient(hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+    width: 80px;
+    height: 80px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+p.circle{
+    font-size: 40px;
+    font-weight: 500;
+    margin-top: 5px;
+    margin-bottom: 0px;
+    padding: 0px;
+}
+small.circle{
+    font-size: 9px;
+    color: hsl(0, 0%, 60%);
+    font-weight: 500;
+    margin: 0px;
+    padding: 0px;
+}
+.rev-title{
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 0px;
+}
+.rev{
+    font-size: 9.647px;
+    font-weight: 500;
+    margin-bottom: 0px;
+    color: hsl(0, 0%, 80%);
+    line-height: 0px;
+}
+.sum{
+    padding: 10px 30px;
+    width: 180px;
+    height: 250px;
+    border-radius: 20px;
+    text-align: left;
+    justify-items: left;
+}
+.sum-title{
+    font-weight: bold;
+    color: hsl(224, 30%, 27%);
+    font-size: 12px;
+    margin-bottom: 10px;
+
+}
+.react{
+    background-color: hsl(0, 100%, 97%);
+    padding: 0px 8px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 9.5px;
+    font-weight: bold;
+    width: 165px;
+    color: hsl(0, 100%, 70%);
+}
+.mem{
+    background-color: hsl(39, 100%, 97%);
+    padding: 0px 8px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 9.5px;
+    font-weight: bold;
+    width: 165px;
+    color: hsl(39, 100%, 65%);
+}
+.verb{
+    background-color: hsl(166, 100%, 97%);
+    padding: 0px 8px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 9.5px;
+    font-weight: bold;
+    width: 165px;
+    color: hsl(166, 100%, 40%);
+}
+.vis{
+    background-color: hsl(234, 85%,  97%);
+    padding: 0px 8px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 5px;
+    font-size: 9.5px;
+    font-weight: bold;
+    width: 165px;
+    color: hsl(234, 85%, 35%);
+}
+button{
+    background-color: hsl(224, 30%, 27%);
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    width: 180px;
+    margin-top: 10px;
+    font-size: 9px;
+    color: white;
+}
+button:hover{
+    background-image: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+}
+img{
+    width: 7.5px;
+}
+}
+
+@media screen and (min-width: 500px) and (max-width: 1500px) {
+    /* Styles for screens between 600px and 1024px wide */
+    
+body{
+    background-color: hsl(221, 100%, 96%);
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    font-family: "Hanken Grotesk", sans-serif;
+    padding: 9%;
+}
+.card{
+    display: flex;
+    flex-direction: row;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 20px;
+}
+.pic{
+    background-image: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    padding: 25px;
+    width: 165px;
+    height: 270px;
+    border-radius: 20px;
+    text-align: center;
+    color: hsl(0, 0%, 100%);
+    justify-items: center;
+}
+.pic-title{
+    font-size: 15px;
+    font-weight: 500;
+    color: hsl(0, 0%, 80%);
+    margin-bottom: 20px;
+}
+.pic-circle{
+    border-radius: 100%;
+    background-image: linear-gradient(hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+    width: 95px;
+    height: 95px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+p.circle{
+    font-size: 45px;
+    font-weight: 500;
+    margin-top: 10px;
+    margin-bottom: 0px;
+    padding: 0px;
+}
+small.circle{
+    font-size: 10px;
+    color: hsl(0, 0%, 60%);
+    font-weight: 500;
+    margin: 0px;
+    padding: 0px;
+}
+.rev-title{
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+.rev{
+    font-size: 11.15px;
+    font-weight: 500;
+    margin-bottom: 0px;
+    color: hsl(0, 0%, 80%);
+}
+.sum{
+    padding: 25px;
+    width: 165px;
+    height: 270px;
+    border-radius: 20px;
+    text-align: left;
+    justify-items: left;
+}
+.sum-title{
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: hsl(224, 30%, 27%);
+}
+.react{
+    background-color: hsl(0, 100%, 97%);
+    padding: 0px 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 10px;
+    font-weight: bold;
+    width: 130px;
+    color: hsl(0, 100%, 70%);
+}
+.mem{
+    background-color: hsl(39, 100%, 97%);
+    padding: 0px 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 10px;
+    font-weight: bold;
+    width: 130px;
+    color: hsl(39, 100%, 65%);
+}
+.verb{
+    background-color: hsl(166, 100%, 97%);
+    padding: 0px 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 10px;
+    font-weight: bold;
+    width: 130px;
+    color: hsl(166, 100%, 40%);
+}
+.vis{
+    background-color: hsl(234, 85%,  97%);
+    padding: 0px 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 10px;
+    font-weight: bold;
+    width: 130px;
+    color: hsl(234, 85%, 35%);
+}
+.reaction{
+    background-color: hsl(0, 100%, 97%);
+}
+button{
+    background-color: hsl(224, 30%, 27%);
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    width: 160px;
+    margin-top: 10px;
+    font-size: 10px;
+    color: white;
+}
+button:hover{
+    background-image: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+}
+
+}
+
+
+
